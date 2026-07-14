@@ -4,7 +4,6 @@
 
 This portfolio project analyses a 10,021-customer relational SQLite dataset using SQL and Python. It builds a reproducible customer-level analytical table from customer, subscription, and support data; validates data quality; quantifies churn and revenue impact; identifies high-risk segments; and translates findings into retention recommendations.
 
-> **Disclosure:** The original small dataset was synthetically expanded to 10,021 customers for analytical practice. Results should not be interpreted as real company performance.
 
 ## Tools
 
